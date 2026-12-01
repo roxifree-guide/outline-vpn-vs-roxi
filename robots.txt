@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://outline-vpn-vs-roxi.eurobase.dev/sitemap.xml
